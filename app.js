@@ -264,4 +264,3 @@ app.get("/order-confirmed-page", isLoggedIn, (req, res) => {
 app.listen(3000, () => {
     console.log("Server Running on Port 3000");
 });
-

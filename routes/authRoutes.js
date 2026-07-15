@@ -13,28 +13,7 @@ router.get("/test", (req, res) => {
 router.post("/register", async (req, res) => {
 
     const { name, email, password, role } = req.body;
-    // Input Validation
-
-if (!name || name.trim() === "") {
-    return res.send("Name is required");
-}
-
-if (!email || email.trim() === "") {
-    return res.send("Email is required");
-}
-
-const emailRegex =
-/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-if (!emailRegex.test(email)) {
-    return res.send("Invalid Email Address");
-}
-
-if (!password || password.length < 6) {
-    return res.send("Password must contain at least 6 characters");
-}
-
-    
+     
 
     // Input Validation
 
